@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
 
-const API_BASE_URL =
-  import.meta.env.VITE_API_URL || import.meta.env.VITE_API_BASE_URL || 'https://project-sde.onrender.com'
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000'
 const SAMPLE_PRODUCT = {
   name: 'Florentine Wooden Salad Bowl',
   description:
